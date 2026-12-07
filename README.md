@@ -1,7 +1,5 @@
 # Healthcare Market Data Research
 
-B.Tech final-year project (Jan–May 2025), BITS Pilani.
-
 ## Problem
 Track pricing and availability of pharmaceutical products and medical devices across new markets.
 
